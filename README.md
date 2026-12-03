@@ -79,9 +79,3 @@ Aby zakończyć, wpisz `koniec`.
 - `requirements.txt`: potrzebna biblioteka (`google-genai`)
 - `klucz.txt`: tworzy się sam, trzyma Twój klucz API
 - `notatki.txt`: tworzy się sam, trzyma notatki agenta
-
-## Uwaga
-
-`klucz.txt` to Twój **prywatny** klucz. Nie wysyłaj go nikomu.
-Plik jest w `.gitignore`, więc nie trafi na GitHuba. Jeśli wysyłasz komuś
-folder projektu (np. ZIP-em), najpierw usuń z niego `klucz.txt`.
