@@ -1,0 +1,8 @@
+klucz.txt
+notatki.txt
+.env
+
+.venv/
+venv/
+__pycache__/
+*.pyc
