@@ -55,21 +55,6 @@ przy instalacji zaznacz **Add python.exe to PATH**). Pierwsze uruchomienie
 trwa chwilę, bo program sam instaluje potrzebną bibliotekę.
 Narzędzia Wikipedia, DuckDuckGo i wiadomości potrzebują internetu.
 
-## Co pokazać na lekcji
-
-Wpisz po kolei:
-
-1. `Która jest godzina?` → agent używa **zegara**
-2. `Ile to 1234 * 5678?` → agent używa **kalkulatora**
-3. `Rzuć dwiema kostkami i dodaj wyniki` → agent sam łączy **kilka narzędzi**
-4. `Zapamiętaj, że sprawdzian z matmy jest w piątek` → **zapisuje notatkę**
-5. `Co mam w notatkach?` → **czyta notatki**
-6. `Kim był Mikołaj Kopernik?` → szuka w **Wikipedii**
-7. `Sprawdź w DuckDuckGo, kim jest Elon Musk` → pyta **DuckDuckGo**
-8. `Jakie są najnowsze wiadomości o sztucznej inteligencji?` → pobiera **wiadomości**
-9. `Opowiedz krótki dowcip` → tu żadne narzędzie nie jest potrzebne, odpowiada sam model
-
-Aby zakończyć, wpisz `koniec`.
 
 ## Pliki
 
